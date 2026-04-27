@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Volt Archers Online</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://unpkg.com/peerjs@1.5.2/dist/peerjs.min.js"></script>
+</head>
+<body>
+
+    <div id="game-container">
+        <div id="lobby-overlay">
+            <h2>Multiplayer Online</h2>
+            <div id="connection-controls">
+                <div class="setup-box">
+                    <p>Seu ID: <span id="my-id">...</span></p>
+                    <button id="btn-host">Criar Partida (P1)</button>
+                </div>
+                <div class="setup-box">
+                    <input type="text" id="peer-id-input" placeholder="Cole o ID do amigo aqui">
+                    <button id="btn-join">Entrar na Partida (P2)</button>
+                </div>
+            </div>
+        </div>
+
+        <div id="ui-layer">
+            <div class="player-info" id="p1-info">
+                <span class="label">P1 (Spark)</span>
+                <div class="hp-bar"><div id="p1-health" class="hp-fill"></div></div>
+            </div>
+            
+            <div id="game-messages">Conecte-se para iniciar</div>
+
+            <div class="player-info" id="p2-info">
+                <span class="label">P2 (Volt)</span>
+                <div class="hp-bar"><div id="p2-health" class="hp-fill"></div></div>
+            </div>
+        </div>
+
+        <canvas id="gameCanvas"></canvas>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
